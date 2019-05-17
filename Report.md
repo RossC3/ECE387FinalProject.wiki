@@ -82,7 +82,7 @@ Functions include:
 * **calibrate**: Helper method that calls calX() and calY()
 * **calY**: takes a sample of 100 Y rotation values at rest and calculates the average resting angular position on the Y axis
 * **calX**: takes a sample of 100 X rotation values at rest and calculates the average resting angular position on the X axis
-
+* **atRest**: Determines if the user is in motion or at a starting position.
 
 **TiltControls.py**
 
@@ -137,8 +137,23 @@ The library for the MPU6050 Chip was the same one I used for my midterm project.
 
 **The Device**
 
-The smart belt device consists of a weightlifting belt 
+<p align="center">
+<img src="https://github.com/RossC3/ECE387_Midterm/blob/master/Implementation%20Flow%20Chart.jpg">
+</p>
 
+<p align="center">
+<b>Smart Belt</b>
+</p>  
+
+The smart belt device consists of a weightlifting belt made by Fire Team Fit, a Raspberry Pi, a haptic feedback motor, and a breadboard holding the MPU6050 gyro/accelerometer. The Raspberry Pi was mounted to the belt using velcro. To hold the breadboard and gyro in the correct position a 3D printed part was created and attached in the center of the belt above the Raspberry Pi. For testing, only one haptic motor was used at the front of the belt, with options for more to implemented on the right, left and back side.
+
+<p align="center">
+<img src="https://github.com/RossC3/ECE387_Midterm/blob/master/Implementation%20Flow%20Chart.jpg">
+</p>
+
+<p align="center">
+<b>3D Printed Breadboard Holder</b>
+</p>  
 
 # Results
 
