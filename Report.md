@@ -2,7 +2,7 @@
 
 ### Objective
 
-The goal of this project was to create a smart weightlifting belt that could improve weightlifting performance and safety for the user. Documentation and the setup process for the project can be found below. A demo of the device's application in performing squats and deadlifts is included as well.
+The goal of this project was to create a smart weightlifting belt that could improve weightlifting performance and safety for the user. Using a gyroscope/accelerometer, the belt monitors the tilt of the user in all for directions and provides haptic feedback to notify the user of dangerous movements. Documentation and the setup process for the project can be found below. A demo of the device's application in performing squats and deadlifts is included as well.
 
 ### Background Information
 
@@ -121,6 +121,25 @@ Functions and Classes Include:
 
 
 ### Implementation
+
+**Software**
+
+The library for the MPU6050 Chip was the same one I used for my midterm project. Setup.py handles the reading and writing from the MPU6050 module. This information is then filtered through Calculations.py to create meaningful data such as horizontal rotation and whether or not the gyroscope is at rest. Calibrations.py, which is not apart of the library, takes the rotational readings from Calculations and upon execution of its functions calibrates and calculates the parameters for the smart belts tilt sensing. These parameters are then filtered through TiltControls.py, setting the sensitivity for the belt in all directions. MainGUI.py is the way the user interacts with the smart belt and utilizes the other scripts to calibrate the belt for an exercise and perform an exercise.
+
+<p align="center">
+<img src="https://github.com/RossC3/ECE387_Midterm/blob/master/Implementation%20Flow%20Chart.jpg">
+</p>
+
+<p align="center">
+<b>Library Implementation Flow Chart</b>
+</p>  
+
+
+**The Device**
+
+The smart belt device consists of a weightlifting belt 
+
+
 # Results
 
 # Helpful Resources
