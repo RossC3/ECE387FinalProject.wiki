@@ -99,7 +99,26 @@ Functions include:
 
 **Calibrations.py**
 
+Calibrations.py is what makes it possible for the belt to accurately spot the user. It uses Calculations.py to determine if the user is at rest and then calculates the maximum rotation in all directions for each rep the user completes and stores each of these values in a separate array dedicated to rotations in their respective direction. After an amount of calibration reps are finished, the average and standard deviation of each max rotation is calculated and stored in variables for later use by the MainGUI.py script.
+
+Functions Include:
+
+* **CalibrateBelt**: Counts repetitions and finds the average and standard deviation of all x, y, and z rotations.
+* **CalculateRep**: Calculates x, y, and z rotations of the body during a repetition.
+
+
 **MainGUI.py**
+
+The MainGUI.py script is an example of how an application that uses the smart belt could work. Using the RealVNC Viewer application the GUI can be put on someone's Phone and run on startup for the prototype. The GUI was created using Pygame and consists of different screens with options for different lifts and calibrating the belt for those lifts. This script also stores the maximum rotations in each direction for future use while lifting. A Class for creating buttons is also included in this script for added features.
+
+Functions and Classes Include:
+
+* **button**: creates a button object that can manipulate the GUI.
+* **redrawWindow**: Redraws original window on the start screen.
+* **calibrationScreen**: Creates a screen for calibrating the belt for an exercise.
+* **liftScreen**: Creates a screen for calibrating the belt for an exercise.
+* **exerciseScreen**: creates a screen for calibrating the belt for an exercise.
+
 
 ### Implementation
 # Results
