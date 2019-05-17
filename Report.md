@@ -38,6 +38,14 @@ Important Pins
 
 ### Hardware
 
+<p align="center">
+<img src="https://github.com/RossC3/ECE387FinalProject/blob/master/HardwarePic.jpg">
+</p>
+
+<p align="center">
+<b>Wiring Diagram</b>
+</p>  
+
 For this project, the Raspberry Pi was chosen because of previous experience and the ability to create a simple graphic user interface for testing and an application. For early attempts at building the belt and testing the model used was a Raspberry Pi 3 B+, with the final prototype using a Raspberry Pi Zero W. Testing was done on the more robust Pi 3 due to it's higher clock speed which helped improve developer experience while tinkering with code and finetuning the belt. While the majority of the belts abilities come from its software's use of the MPU 6050 Accelerometer and Gyroscope, 3.3 V haptic feedback motors used commonly in mobile phones were incorporated into the final product as a warning for the user that their motion is unnatural.
 
 ### Software
@@ -127,11 +135,11 @@ Functions and Classes Include:
 The library for the MPU6050 Chip was the same one I used for my midterm project. Setup.py handles the reading and writing from the MPU6050 module. This information is then filtered through Calculations.py to create meaningful data such as horizontal rotation and whether or not the gyroscope is at rest. Calibrations.py, which is not apart of the library, takes the rotational readings from Calculations and upon execution of its functions calibrates and calculates the parameters for the smart belts tilt sensing. These parameters are then filtered through TiltControls.py, setting the sensitivity for the belt in all directions. MainGUI.py is the way the user interacts with the smart belt and utilizes the other scripts to calibrate the belt for an exercise and perform an exercise.
 
 <p align="center">
-<img src="https://github.com/RossC3/ECE387_Midterm/blob/master/Implementation%20Flow%20Chart.jpg">
+<img src="https://github.com/RossC3/ECE387FinalProject/blob/master/Final%20Project.jpg">
 </p>
 
 <p align="center">
-<b>Library Implementation Flow Chart</b>
+<b>Software Implementation Flow Chart</b>
 </p>  
 
 
@@ -148,7 +156,7 @@ The library for the MPU6050 Chip was the same one I used for my midterm project.
 The smart belt device consists of a weightlifting belt made by Fire Team Fit, a Raspberry Pi, a haptic feedback motor, and a breadboard holding the MPU6050 gyro/accelerometer. The Raspberry Pi was mounted to the belt using velcro. To hold the breadboard and gyro in the correct position a 3D printed part was created and attached in the center of the belt above the Raspberry Pi. For testing, only one haptic motor was used at the front of the belt, with options for more to implemented on the right, left and back side.
 
 <p align="center">
-<img src="https://github.com/RossC3/ECE387_Midterm/blob/master/Implementation%20Flow%20Chart.jpg">
+<img src="https://github.com/RossC3/ECE387FinalProject/blob/master/GyroHolder.PNG">
 </p>
 
 <p align="center">
