@@ -103,8 +103,8 @@ Calibrations.py is what makes it possible for the belt to accurately spot the us
 
 Functions Include:
 
-* **CalibrateBelt**: Counts repetitions and finds the average and standard deviation of all x, y, and z rotations.
-* **CalculateRep**: Calculates x, y, and z rotations of the body during a repetition.
+* **calibrateBelt**: Counts repetitions and finds the average and standard deviation of all x, y, and z rotations.
+* **calculateRep**: Calculates x, y, and z rotations of the body during a repetition.
 
 
 **MainGUI.py**
