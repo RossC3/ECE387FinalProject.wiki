@@ -36,8 +36,14 @@ Important Pins
 
 # Design Description and User's Guide
 
+### Hardware
+
+For this project, the Raspberry Pi was chosen because of previous experience and the ability to create a simple graphic user interface for testing and an application. For early attempts at building the belt and testing the model used was a Raspberry Pi 3 B+, with the final prototype using a Raspberry Pi Zero W. Testing was done on the more robust Pi 3 due to it's higher clock speed which helped improve developer experience while tinkering with code and finetuning the belt. While the majority of the belts abilities come from its software's use of the MPU 6050 Accelerometer and Gyroscope, 3.3 V haptic feedback motors used commonly in mobile phones were incorporated into the final product as a warning for the user that their motion is unnatural.
+
 # Results
 
 # Helpful Resources
 
 # References
+
+https://www.spine-health.com/conditions/sports-and-spine-injuries/bodybuilding-weightlifting-and-back-pain
