@@ -165,7 +165,64 @@ The smart belt device consists of a weightlifting belt made by Fire Team Fit, a 
 
 # Results
 
+### Demos
+
+* **Demo of Components**:
+* **Demo of Smart Belt**:
+
+### Presentation of Results
+
+I was able to create a smart weightlifting belt that can successfully detect unnecessary stress and improper form by measuring rotation in the x,y, and z directions using a gyroscope and accelerometer. This system has a basic GUI which can be easily added to and manipulated to provide a better user experience with premade objects such as buttons.
+
+**Cost**
+
+
+**Challenges**
+
+Challenges Faced include:
+
+* Determining the best way in which to calibrate the belt. Originally the thought process was to create arrays and then add to them over time to improve performance of the tilt sensing, but this proved too complex to implement individually for more than one lift at a time. 
+* Determining the difference between small movements by the body and the movements of a lift for calibration. This was done partially through coding and by trial and error of using the belt.
+* Originally I had intended to use a PN532 RFID/NFC board to store the values of a user's lifting rotations for a user by user basis, but the board was damaged during setup and was only able to work in a configuration with an Arduino. Cost also became an issue with replacing the board.
+
+**Improvements**
+
+Improvements include:
+
+* Creating a more robust GUI that simplifies user interaction
+* Using arrays to store lifting tilt maximums and minimums to optimize tilt sensitivity.
+* Incorporating a user by user experience with RFID/NFC or by storing user information in a local database.
+* Cleaning up redundant code within the GUI and other scripts
+* Modeling parts for the belt with limited CAD experience.
+
+
+**Learnings**
+
+* I originally went into the project with plans to build a super high tech belt with gyroscopes, RFID/NFC, and a muscular EMG sensor, but the scale of incorporating these chips, troubles with components and the cost associated with materials put a limit on what I was able to do. I think having grand ideas is important, but this project has definitely taught me how to break down big ideas into little, accomplishable tasks that make projects easier.
+* Better understanding of python and object-oriented programming.
+* Knowledge of 3D modeling and rapid prototyping.
+
+
+
+
+### Conclusion
+
+Creation of a weightlifting belt that can monitor a user's lifting form and notify them if there is a need for correction, in my mind was successful. However, improvements can be made to improve user experience and add more usefulness and practicality to this system as a real-life product.
+
 # Helpful Resources
+
+### Buying Links
+* **MPU 6050**: https://www.amazon.com/gp/product/B0151GI5VI/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1
+* **Raspberry Pi Zero**: https://www.amazon.com/gp/product/B07CMVDHWB/ref=ppx_yo_dt_b_asin_title_o04_s01?ie=UTF8&psc=1
+* **Haptic Motors**: https://www.amazon.com/BestTong-0-05A-Mobile-Vibration-10x2-7mm/dp/B076ZS77T1/ref=sr_1_fkmrnull_1_sspa?keywords=haptic+mini+motor+disk&qid=1554824756&s=gateway&sr=8-1-fkmrnull-spons&psc=1
+* **Weightlifting Belt**: https://www.amazon.com/gp/product/B013FFGQ5E/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1
+
+### Learning Tools
+* **Learn more about Gyroscopes and Accelerometers here**: https://www.livescience.com/40103-accelerometer-vs-gyroscope.html
+* **Raspberry Pi Quick Start Guide**: https://projects.raspberrypi.org/en/projects/raspberry-pi-getting-started
+* **Python Programming Guides and Pygame Tutorial**: https://techwithtim.net/
+* **MPU 6050 Interfacing and Start Up**: http://www.electronicwings.com/raspberry-pi/mpu6050-accelerometergyroscope-interfacing-with-raspberry-pi
+* **MPU 6050 Data/Spec Sheet**: https://www.invensense.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf
 
 # References
 
