@@ -40,6 +40,68 @@ Important Pins
 
 For this project, the Raspberry Pi was chosen because of previous experience and the ability to create a simple graphic user interface for testing and an application. For early attempts at building the belt and testing the model used was a Raspberry Pi 3 B+, with the final prototype using a Raspberry Pi Zero W. Testing was done on the more robust Pi 3 due to it's higher clock speed which helped improve developer experience while tinkering with code and finetuning the belt. While the majority of the belts abilities come from its software's use of the MPU 6050 Accelerometer and Gyroscope, 3.3 V haptic feedback motors used commonly in mobile phones were incorporated into the final product as a warning for the user that their motion is unnatural.
 
+### Software
+
+**Setup.py**
+
+This script was modified from a script found at [Electronic Wings](http://www.electronicwings.com/raspberry-pi/mpu6050-accelerometergyroscope-interfacing-with-raspberry-pi).
+
+Setup.py allocates register space, initializes the necessary pins on the Raspberry Pi and processes all the data from the MPU 6050 module formatting it into useable outputs. The gyroscopic data is converted to degrees per second and the Accelerometer is converted to g's. This module is not meant to be directly interfaced with by the user but is implemented by other modules within the library, but does contain get Methods for all 6 axis values incase a desired implementation calls for it.
+
+Functions include:
+
+* **MPU_Init**: Writes data from MPU 6050 to registers allocated to it at run time.
+* **read_raw_data**: Reads data from the MPU 6050 device based on the address of the component given
+* **getGx**: returns X angular velocity in degrees per second
+* **getGy**: returns Y angular velocity in degrees per second
+* **getGz**: returns Z angular velocity in degrees per second
+* **getAx**: returns X acceleration in G-Force (g)
+* **getAy**: returns Y acceleration in G-Force (g)
+* **getAz**: returns Z acceleration in G-Force (g)
+
+
+**Calculations.py**
+
+Calculations.py imports data from Setup.py and handles calibration of the gyroscope to account for errors in measurements due to the physical position of the chip. The calibration function works by collecting one thousand samples of rotations on each of the axes at rest calculated from the acceleration data and finding the average value. These calibrations are then used to correct the error in rotation by normalizing the calculated rotation by the average calculated.
+
+Calculations.py can be used by other scripts to give the +/- rotation away from zero on both the X and Y axis and also has get methods for each axis' acceleration value converted from g's to meters per second for ease of use.
+
+Functions include:
+
+* **dist**: calculates the distance between two points or values on the  xyz axes
+* **getYRotation**: Outputs +/- Y rotation from approximately zero based on calibration
+* **getXRotation**: Outputs +/- X rotation from approximately zero based on calibration
+* **getZRotation**: Similar to other functions, but is not consistent 100% of the time. Needs further reworking and connection to magnometer to get correct measurements
+* **getXAcceleration**: Returns X acceleration component in m/s
+* **getYAcceleration**: Returns Y acceleration component in m/s
+* **getZAcceleration**: Returns Z acceleration component in m/s
+* **getXG**: Returns X angular velocity in degrees per second
+* **getYG**: Returns Y angular velocity in degrees per second
+* **getZG**: Returns Z angular velocity in degrees per second
+* **resultantForce**: Calculates Magnitude of Resultant Force based on acceleration on all 3 axes and a given mass
+* **calibrate**: Helper method that calls calX() and calY()
+* **calY**: takes a sample of 100 Y rotation values at rest and calculates the average resting angular position on the Y axis
+* **calX**: takes a sample of 100 X rotation values at rest and calculates the average resting angular position on the X axis
+
+
+**TiltControls.py**
+
+TiltControls.py imports data from Calculations.py in order to create methods that output whether the MPU 6050 chip is tilting and on what access it is. When implemented in another script, the orientation of the chip has to be set by the user in order to determine the primary horizontal axis. The methods within the module, e.g. Right() return a boolean in order to tell the user if the chip is tilting to the right or not. The user must also set the tilt sensitivity of the controller. For example, the controls for the demo game included in this wiki are extremely sensitive with the Right() method returning true if the degree of rotation exceeds 1 degree. However in another implementation, such as one focused on monitoring balance, the threshold before Right() returned true would be greatly increased. The idea behind this script was that for many applications like balancing or controlling objects, it would be the only module necessary for the user to use.
+
+Functions include:
+
+* **setOrientation**: Defines whether the X or Y axis is the vertical axis of the Controller with input 0 for Y and 1 for X. The default setting is Y.
+* **setSensitivity**: Defines the degrees of sensitivity before Right, Up, Down, and Left methods return True for tilt in their respective directions. Increasing the inputs decreases sensitivity to Tilt.
+* **Right**: Detects if the controller's tilt is past the +horizontal degree sensitivity
+* **Left**: Detects if the controller's tilt is past the -horizontal degree sensitivity
+* **Up**: Detects if the controller's tilt is past the +vertical degree sensitivity
+* **Down**: Detects if the controller's tilt is past the -vertical degree sensitivity
+
+**Calibrations.py**
+
+**MainGUI.py**
+
+### Implementation
 # Results
 
 # Helpful Resources
