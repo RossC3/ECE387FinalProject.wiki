@@ -189,6 +189,7 @@ Challenges Faced include:
 
 Improvements include:
 
+* Attaching a battery pack to the belt for more mobile use.
 * Creating a more robust GUI that simplifies user interaction
 * Using arrays to store lifting tilt maximums and minimums to optimize tilt sensitivity.
 * Incorporating a user by user experience with RFID/NFC or by storing user information in a local database.
