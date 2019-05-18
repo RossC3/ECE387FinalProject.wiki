@@ -130,6 +130,8 @@ Functions and Classes Include:
 
 ### Implementation
 
+The design process for this device started by utilizing software libraries and developing scripts that in theory would help the built function in the way desired. Then once these scripts and the GUI were built testing was done by manipulating the gyroscope and accelerometer and then seeing whether the desired results were achieved. After this, the system, a Raspberry Pi 3 B+, was attached to the belt with cardboard and velcro for preliminary testing. Once this proved to meet the needs of the project, a more polished prototype with a 3D printed gyroscope holder replaced the cardboard mockup and an encased Raspberry pi Zero replaced the larger 3 B+. The last step was attaching the haptic motors to the belt and then the demos were filmed and the project complete.
+
 **Software**
 
 The library for the MPU6050 Chip was the same one I used for my midterm project. Setup.py handles the reading and writing from the MPU6050 module. This information is then filtered through Calculations.py to create meaningful data such as horizontal rotation and whether or not the gyroscope is at rest. Calibrations.py, which is not apart of the library, takes the rotational readings from Calculations and upon execution of its functions calibrates and calculates the parameters for the smart belts tilt sensing. These parameters are then filtered through TiltControls.py, setting the sensitivity for the belt in all directions. MainGUI.py is the way the user interacts with the smart belt and utilizes the other scripts to calibrate the belt for an exercise and perform an exercise.
