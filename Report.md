@@ -167,14 +167,14 @@ The smart belt device consists of a weightlifting belt made by Fire Team Fit, a 
 
 ### Demos
 
-* **Demo of Components**:
-* **Demo of Smart Belt**:
+* **Demo of Components**: https://youtu.be/yzpMwBoEnIY
+* **Demo of Smart Belt**: https://www.youtube.com/watch?v=8UBk4kNxSNQ&t=3s
 
 ### Presentation of Results
 
 I was able to create a smart weightlifting belt that can successfully detect unnecessary stress and improper form by measuring rotation in the x,y, and z directions using a gyroscope and accelerometer. This system has a basic GUI which can be easily added to and manipulated to provide a better user experience with premade objects such as buttons.
 
-**Cost**
+**Bill of Materials**
 
 
 **Challenges**
@@ -227,4 +227,8 @@ Creation of a weightlifting belt that can monitor a user's lifting form and noti
 
 # References
 
-https://www.spine-health.com/conditions/sports-and-spine-injuries/bodybuilding-weightlifting-and-back-pain
+* Hyde, Thomas E. “Bodybuilding, Weightlifting and Back Pain.” Spine, www.spine-health.com/conditions/sports-and-spine-injuries/bodybuilding-weightlifting-and-back-pain.
+
+* “MPU6050 (Accelerometer+Gyroscope) Interfacing with Raspberry Pi |..” ElectronicWings - A Platform to Learn about Electronics, www.electronicwings.com/raspberry-pi/mpu6050-accelerometergyroscope-interfacing-with-raspberry-pi.
+
+
