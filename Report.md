@@ -146,7 +146,7 @@ The library for the MPU6050 Chip was the same one I used for my midterm project.
 **The Device**
 
 <p align="center">
-<img src="https://github.com/RossC3/ECE387_Midterm/blob/master/Implementation%20Flow%20Chart.jpg">
+<img src="https://github.com/RossC3/ECE387FinalProject/blob/master/Smart%20Belt%20Picture.jpg">
 </p>
 
 <p align="center">
@@ -176,6 +176,13 @@ I was able to create a smart weightlifting belt that can successfully detect unn
 
 **Bill of Materials**
 
+<p align="center">
+<img src="https://github.com/RossC3/ECE387FinalProject/blob/master/Bill%20of%20Materials.PNG">
+</p>
+
+<p align="center">
+<b>Bill of Materials</b>
+</p>  
 
 **Challenges**
 
